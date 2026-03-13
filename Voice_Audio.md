@@ -1,0 +1,3 @@
+voiceSound \
+voiceVolume \
+voicePitch
