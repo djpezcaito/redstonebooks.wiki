@@ -1,9 +1,9 @@
 # Commands
 
-Open book
+Open book:
 
-/redstonebook open <id>
+`/redstonebook open <id>`
 
-Example
+Example:
 
-/redstonebook open guardian
+`/redstonebook open guardian`
