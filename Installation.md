@@ -4,7 +4,7 @@
 
 2. Put the mod in
 
-    `.minecraft/mods/`
+    .minecraft/mods/
 
 3. Launch the game
 
