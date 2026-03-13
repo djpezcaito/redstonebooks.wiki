@@ -1,9 +1,11 @@
 # Redstone Books
+![Logo](../docs/logo.png)
 Redstone Books is a cinematic book system for Minecraft Forge 1.20.1.
-![RedStone Books logo](https://github.com/djpezcaito/redstonebooks/raw/a8491158d4d2c65b60661364064137ae7f7c88df/src/main/resources/logo.png)
+
+![Logo](../docs/showcase.png)
 
 It allows displaying animated books on screen with text, voice, animations and custom layout using JSON configuration files.
-
+![Banner](../docs/banner.png)
 **Features**
 
 - Frame animation support
