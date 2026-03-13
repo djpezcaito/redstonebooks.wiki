@@ -1,10 +1,10 @@
 # Animation
 
-enabled
-folder
-frameCount
-frameRate
+enabled \
+folder \
+frameCount \
+frameRate 
 
-fadeOutTicks
-fadeInTicks
+fadeOutTicks \
+fadeInTicks \
 blackHoldTicks
