@@ -1,12 +1,12 @@
 # Layout
 
-openBookWidth
+openBookWidth \
 openBookHeight
 
-textStartX
-textStartY
-textWidth
+textStartX \
+textStartY \
+textWidth \
 textHeight
 
-pageIndicatorX
+pageIndicatorX \
 pageIndicatorY
