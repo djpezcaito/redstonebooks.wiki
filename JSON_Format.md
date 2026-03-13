@@ -4,34 +4,34 @@ Each book is defined in
 
 config/redstonebooks/books/
 
-Example
+Example:
 
-{
-  "id": "guardian",
+`{` \
+`  "id": "guardian",` \
 
-  "theme": {
-    "folder": "guardian"
-  },
+`  "theme": {` \
+`    "folder": "guardian"` \
+`  },`
 
-  "animation": {
-    "enabled": true,
-    "folder": "guardian/anim",
-    "frameCount": 143,
-    "frameRate": 1
-  },
+`  "animation": {` \
+`    "enabled": true,` \
+`    "folder": "guardian/anim",` \
+`    "frameCount": 143,` \
+`    "frameRate": 1` \
+`  },`
 
-  "layout": {
-    "mode": "single_page"
-  },
+`  "layout": {` \
+`    "mode": "single_page"` \
+`  },`
 
-  "style": {
-    "textScale": 1.0
-  },
+`  "style": {` \
+`    "textScale": 1.0` \
+`  },`
 
-  "pages": [
-    {
-      "durationTicks": 200,
-      "text": "Example"
-    }
-  ]
-}
+`  "pages": [` \
+`    {` \
+`      "durationTicks": 200,` \
+`      "text": "Example"` \
+`    }` \
+`  ]` \
+`}`
