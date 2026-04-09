@@ -1,26 +1,73 @@
 # 🚀 Getting Started
 
-Create your first cinematic book.
+This guide helps you create your first cinematic book.
 
-## 1. Create JSON
+---
+
+## 1. Create the JSON file
+
+Create a file here:
+
+```text
 config/redstonebooks/books/mybook.json
+```
+
+---
 
 ## 2. Add textures
-assets/redstonebooks/textures/books/mybook/
 
-Required:
-- book_reading.png
-- book_cover.png
+Create this folder in your resourcepack:
+
+```text
+assets/redstonebooks/textures/books/mybook/
+```
+
+Required files:
+
+```text
+book_cover.png
+book_reading.png
+```
+
+Optional animation frames:
+
+```text
+assets/redstonebooks/textures/books/mybook/anim/frame_001.png
+assets/redstonebooks/textures/books/mybook/anim/frame_002.png
+...
+```
+
+---
 
 ## 3. Add sounds (optional)
-assets/redstonebooks/sounds/books/mybook/
 
-## 4. Run command
+Create this folder:
+
+```text
+assets/redstonebooks/sounds/books/mybook/
+```
+
+Then register them in `sounds.json`.
+
+---
+
+## 4. Open the book in-game
+
+```text
 /redstonebook open mybook
+```
+
+---
+
+## ✅ Done
+
+Your cinematic book should now appear in-game.
 
 ---
 
 ## ⚠️ Common mistakes
-- Wrong paths
+
+- Wrong folder paths
 - Missing textures
-- sounds.json incorrect
+- Incorrect `sounds.json`
+- Wrong `<id>` in command or file name

@@ -31,4 +31,13 @@ Crea libros cinematográficos animados en Minecraft mediante JSON.
 ---
 
 ## 🎬 Video Showcase
+
 https://www.youtube.com/watch?v=2sRW0gdTyeA
+
+---
+
+## 📦 Project Links
+
+- CurseForge: https://www.curseforge.com/minecraft/mc-mods/redstone-books
+- Modrinth: https://modrinth.com/mod/redstonebooks
+- GitHub: https://github.com/djpezcaito/redstonebooks
