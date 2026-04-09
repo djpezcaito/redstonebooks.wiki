@@ -1,7 +1,6 @@
 # 📖 Redstone Books Wiki
 
-Create cinematic animated books in Minecraft using JSON.
-
+Create cinematic animated books in Minecraft using JSON.  
 Crea libros cinematográficos animados en Minecraft mediante JSON.
 
 ---
@@ -18,8 +17,6 @@ Crea libros cinematográficos animados en Minecraft mediante JSON.
 - [[EN - Examples]]
 - [[EN - Troubleshooting]]
 
----
-
 ### 🇪🇸 Español
 - [[ES - Inicio]]
 - [[ES - Primeros pasos]]
@@ -34,5 +31,4 @@ Crea libros cinematográficos animados en Minecraft mediante JSON.
 ---
 
 ## 🎬 Video Showcase
-
 https://www.youtube.com/watch?v=2sRW0gdTyeA

@@ -1,0 +1,3 @@
+# Resourcepack Guide
+
+Folder structure.
