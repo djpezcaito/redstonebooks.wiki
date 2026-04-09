@@ -1,3 +1,15 @@
-# Configuración del libro
+# ⚙️ Configuración del libro
 
-Explica la estructura JSON.
+Cada libro se define con JSON.
+
+Secciones:
+- meta
+- theme
+- animation
+- assets
+- options
+- style
+- typewriter
+- layout
+- transition
+- pages

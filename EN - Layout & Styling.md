@@ -1,3 +1,11 @@
-# Layout & Styling
+# 🎨 Layout & Styling
 
-Text and layout settings.
+## Layout modes
+- book
+- paper
+- note
+
+## Style
+- textScale
+- align
+- textColor

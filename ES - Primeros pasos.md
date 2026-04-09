@@ -1,7 +1,5 @@
 # 🚀 Primeros pasos
 
-Crea tu primer libro cinematográfico.
-
 1. Crear JSON:
 config/redstonebooks/books/mybook.json
 

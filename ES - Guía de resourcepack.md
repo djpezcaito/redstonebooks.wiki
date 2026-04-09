@@ -1,3 +1,9 @@
-# Guía de resourcepack
+# 📦 Guía de resourcepack
 
-Estructura de carpetas.
+Estructura:
+
+assets/redstonebooks/
+├── textures/books/<id>/
+└── sounds/books/<id>/
+
+No usar textures/gui

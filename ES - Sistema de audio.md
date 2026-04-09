@@ -1,3 +1,6 @@
-# Sistema de audio
+# 🎵 Sistema de audio
 
-Configuración de sonido.
+Ruta:
+assets/redstonebooks/sounds/books/<id>/
+
+Requiere sounds.json

@@ -1,3 +1,5 @@
-# Layout y estilo
+# 🎨 Layout y estilo
 
-Configuración visual.
+- textScale
+- align
+- textColor

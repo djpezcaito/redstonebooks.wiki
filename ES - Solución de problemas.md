@@ -1,3 +1,5 @@
-# Solución de problemas
+# 🛠️ Solución de problemas
 
-Errores comunes.
+Texturas rosa/negro → ruta incorrecta
+Sin sonido → sounds.json
+Sin animación → carpeta o frames

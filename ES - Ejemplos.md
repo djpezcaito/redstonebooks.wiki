@@ -1,3 +1,5 @@
-# Ejemplos
+# 🧪 Ejemplos
 
-Configuraciones de ejemplo.
+Libro básico
+Libro animado
+Libro con audio

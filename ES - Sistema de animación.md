@@ -1,3 +1,7 @@
-# Sistema de animación
+# 🎬 Sistema de animación
 
-Animación por frames.
+Carpeta:
+textures/books/<id>/anim/
+
+Formato:
+frame_001.png
